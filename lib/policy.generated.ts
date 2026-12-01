@@ -1,5 +1,5 @@
 /* 자동 생성. scripts/refresh-policy.mjs 가 법제처·금융위 규정에서 다시 씁니다. */
-export const POLICY_FETCHED_AT = "2026-11-30"
+export const POLICY_FETCHED_AT = "2026-12-01"
 
 export const POLICY_SOURCES = {
   "income": {
@@ -126,8 +126,8 @@ export const POLICY_SOURCES = {
     "query": "국민건강보험법 시행령",
     "id": "002813",
     "name": "국민건강보험법 시행령",
-    "enforced": "2026-10-01",
-    "promulgated": "2026-09-15",
+    "enforced": "2026-12-01",
+    "promulgated": "2026-11-30",
     "revision": "일부개정"
   },
   "ltcDecree": {
