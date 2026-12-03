@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02",
+  "fetchedAt": "2026-12-04",
   "source": "법제처 국가법령정보 공동활용",
   "sources": {
     "income": {
@@ -86,9 +86,9 @@
       "query": "종합부동산세법 시행령",
       "id": "009968",
       "name": "종합부동산세법 시행령",
-      "enforced": "2026-10-01",
-      "promulgated": "2026-09-30",
-      "revision": "일부개정"
+      "enforced": "2026-12-03",
+      "promulgated": "2026-12-01",
+      "revision": "타법개정"
     },
     "specialTax": {
       "query": "조세특례제한법",

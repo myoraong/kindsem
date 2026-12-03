@@ -1,5 +1,5 @@
 /* 자동 생성. scripts/refresh-policy.mjs 가 법제처·금융위 규정에서 다시 씁니다. */
-export const POLICY_FETCHED_AT = "2026-12-02"
+export const POLICY_FETCHED_AT = "2026-12-04"
 
 export const POLICY_SOURCES = {
   "income": {
@@ -86,9 +86,9 @@ export const POLICY_SOURCES = {
     "query": "종합부동산세법 시행령",
     "id": "009968",
     "name": "종합부동산세법 시행령",
-    "enforced": "2026-10-01",
-    "promulgated": "2026-09-30",
-    "revision": "일부개정"
+    "enforced": "2026-12-03",
+    "promulgated": "2026-12-01",
+    "revision": "타법개정"
   },
   "specialTax": {
     "query": "조세특례제한법",
