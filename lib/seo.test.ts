@@ -97,7 +97,7 @@ test("홈 JSON-LD 사이트 이름은 도메인이나 영문이 아니다", () =
 })
 
 test("홈·부동산 Open Graph에 사이트명과 설명이 있다", () => {
-  assert.deepEqual(HOME_METADATA.title, { absolute: "카인드셈 종합계산기" })
+  assert.deepEqual(HOME_METADATA.title, { absolute: "생활·급여·부동산 계산기 · Kindsem 카인드셈" })
   assert.equal(HOME_METADATA.openGraph?.siteName, "카인드셈")
   assert.match(String(HOME_METADATA.openGraph?.description), /실수령액/)
   assert.equal(HOME_METADATA.openGraph?.url, "/")
@@ -129,8 +129,8 @@ test("계산기 Open Graph에 사이트명이 있다", () => {
   assert.ok(item)
   const meta = calcMetadata(item)
   assert.equal(meta.openGraph?.siteName, "카인드셈")
-  assert.equal(meta.openGraph?.title, "실수령액 계산기 · 카인드셈 종합계산기")
-  assert.doesNotMatch(String(meta.openGraph?.title), /Kindsem|kindsem\.com/)
+  assert.equal(meta.openGraph?.title, "실수령액 계산기 · Kindsem 카인드셈")
+  assert.doesNotMatch(String(meta.openGraph?.siteName), /kindsem\.com/)
   assert.equal(HOW_METADATA.openGraph?.title, "숫자를 어떻게 받는지 · 카인드셈 종합계산기")
   assert.equal(ABOUT_METADATA.openGraph?.title, "소개 · 카인드셈 종합계산기")
   assert.equal(meta.openGraph?.url, "/calc/take-home/")

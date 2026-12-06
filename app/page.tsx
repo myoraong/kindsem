@@ -2,7 +2,6 @@ import { AdSenseInPage } from "@/components/adsense-inpage"
 import { FaqList } from "@/components/calc/faq-list"
 import { HomeBrowse } from "@/components/home-browse"
 import { HomeHow } from "@/components/home-how"
-import { HomeUses } from "@/components/home-uses"
 import { HomeWhy } from "@/components/home-why"
 import { JsonLd } from "@/components/json-ld"
 import { SenaFigure } from "@/components/sena"
@@ -15,11 +14,11 @@ const HOME_FAQ = [
   },
   {
     q: "세율은 어디서 가져오나요?",
-    a: "세법과 세율 등 지금 현행법인 법령·고시를 읽고, 바뀌면 계산에 반영됩니다.",
+    a: "세법과 세율 등 지금 현행법인 법령·고시를 읽고, 바뀌면 계산에 실시간으로 반영이 됩니다",
   },
   {
     q: "실수령액 계산 결과가 회사 명세서와 다릅니다.",
-    a: "기본은 연말정산 월평균입니다. 본인 기본공제에 넣은 부양가족 인원×150만 원을 더하고, 1년 세를 12로 나눕니다. 이번 달 명세서를 고르면 간이세액표를 봅니다. 신용카드·보험료는 어느 쪽이든 넣지 않습니다.",
+    a: "부양가족 수, 비과세 수당, 연말정산 반영 여부에 따라 차이가 납니다. 카인드셈은 본인 기본공제에, 넣은 부양가족 인원×150만 원을 더합니다. 신용카드·보험료는 빼 두었습니다.",
   },
   {
     q: "취득세에 생애최초 감면이 적용되나요?",
@@ -27,7 +26,7 @@ const HOME_FAQ = [
   },
   {
     q: "빠진 공제가 있다는데, 어떤 건가요?",
-    a: "부양가족 추가 공제, 미성년 증여 2천만 원 추가, 수도권 절대한도, 스트레스 DSR 등은 법령·고시 표에 개인별 변수가 들어가서 넣지 않았습니다.",
+    a: "부양가족 추가 공제, 미성년 증여 2천만 원 추가, 간이세액표, 수도권 절대한도, 스트레스 DSR 등은 법령·고시 표에 개인별 변수가 들어가서 넣지 않았습니다.",
   },
 ]
 
@@ -41,12 +40,10 @@ export default function HomePage() {
         <div className="min-w-0 flex-1">
           <p className="text-sm font-medium text-primary">생활 · 급여 · 부동산</p>
           <h1 className="mt-2 text-[1.7rem] font-semibold tracking-tight sm:text-3xl md:text-4xl">
-            카인드셈 종합계산기
+            카인드셈 생활·급여·부동산 계산기
           </h1>
-          <p className="mt-3 max-w-xl text-pretty break-keep text-sm leading-6 text-muted-foreground">
-            명세서·계약서·고지서에 나오는 숫자를, 한국 법령 표에 있는 세율과 상한만으로 가늠합니다.
-            표에 없는 공제는 넣지 않고, 혜택 칸은 해당할 때만 직접 켭니다. 운영자와 법령 출처는 소개와
-            숫자를 어떻게 받는지에 적어 두었습니다.
+          <p className="mt-2 max-w-xl text-sm leading-6 text-muted-foreground">
+            실수령액, 주휴수당, 퇴직금, 취득세, 중개수수료, 자동차세, 양도세, DSR.
           </p>
         </div>
         <SenaFigure priority />
@@ -54,7 +51,6 @@ export default function HomePage() {
 
       <HomeBrowse />
       <HomeWhy />
-      <HomeUses />
       <HomeHow />
       <FaqList items={HOME_FAQ} />
       <AdSenseInPage />
