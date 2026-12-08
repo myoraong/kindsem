@@ -1,5 +1,5 @@
 /* 자동 생성. scripts/refresh-policy.mjs 가 법제처·금융위 규정에서 다시 씁니다. */
-export const POLICY_FETCHED_AT = "2026-12-07"
+export const POLICY_FETCHED_AT = "2026-12-08"
 
 export const POLICY_SOURCES = {
   "income": {
@@ -102,7 +102,7 @@ export const POLICY_SOURCES = {
     "query": "근로기준법",
     "id": "001872",
     "name": "근로기준법",
-    "enforced": "2026-10-08",
+    "enforced": "2026-12-08",
     "promulgated": "2026-04-07",
     "revision": "일부개정"
   },
@@ -110,9 +110,9 @@ export const POLICY_SOURCES = {
     "query": "최저임금법 시행령",
     "id": "005247",
     "name": "최저임금법 시행령",
-    "enforced": "2019-01-01",
-    "promulgated": "2018-12-31",
-    "revision": "일부개정"
+    "enforced": "2026-12-08",
+    "promulgated": "2026-12-07",
+    "revision": "타법개정"
   },
   "pension": {
     "query": "국민연금법",
