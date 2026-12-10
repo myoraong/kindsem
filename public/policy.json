@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-11",
   "source": "법제처 국가법령정보 공동활용",
   "sources": {
     "income": {
@@ -102,8 +102,8 @@
       "query": "근로기준법",
       "id": "001872",
       "name": "근로기준법",
-      "enforced": "2026-12-08",
-      "promulgated": "2026-04-07",
+      "enforced": "2026-12-10",
+      "promulgated": "2026-06-09",
       "revision": "일부개정"
     },
     "minWageDecree": {
