@@ -180,10 +180,10 @@ export const POLICY_SOURCES = {
   },
   "banking": {
     "query": "은행업감독규정",
-    "id": "2100000285624",
+    "id": "2100000289822",
     "name": "은행업감독규정",
-    "enforced": "2026-10-02",
-    "promulgated": "2026-09-29",
+    "enforced": "2026-12-16",
+    "promulgated": "2026-12-16",
     "revision": "일부개정"
   },
   "pensionBase": {
