@@ -196,10 +196,10 @@ export const POLICY_SOURCES = {
   },
   "healthCap": {
     "query": "월별 건강보험료액의 상한과 하한에 관한 고시",
-    "id": "2100000270472",
+    "id": "2100000290764",
     "name": "월별 건강보험료액의 상한과 하한에 관한 고시",
-    "enforced": "2026-01-01",
-    "promulgated": "2025-12-24",
+    "enforced": "2027-01-01",
+    "promulgated": "2026-12-28",
     "revision": "일부개정"
   },
   "expressNotice": {
@@ -455,7 +455,7 @@ export const PAYROLL_INSURANCE = {
   "healthEmployeeRate": 0.03595,
   "longTermCareOfHealth": 0.1314,
   "employmentEmployeeRate": 0.009,
-  "healthEmployeeCap": 4591740,
+  "healthEmployeeCap": 4715790,
   "healthFloor": 20160
 } as const
 
